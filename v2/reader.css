@@ -31,7 +31,7 @@ footer { width: min(1120px, calc(100% - 44px)); margin-inline: auto; }
 .view-switcher button[aria-pressed="true"] { border-bottom-color: var(--blue); background: transparent; color: var(--blue-dark); }
 .view-switcher a { margin-left: auto; border-color: transparent; color: var(--blue); }
 
-.reader-controls { display: grid; grid-template-columns: auto auto minmax(220px, 1fr) auto; gap: 14px 22px; align-items: end; padding: .5rem 0 1.1rem; border-bottom: 1px solid var(--line); }
+.reader-controls { display: grid; grid-template-columns: auto auto minmax(220px, 1fr) auto; gap: 14px 22px; align-items: end; padding: .5rem 0 1.1rem; }
 .chapter-control { display: grid; grid-template-columns: auto minmax(130px, 1fr) auto; gap: 6px; align-items: end; }
 .chapter-control > .control-label { grid-column: 1 / -1; }
 /* Each group in the row is one label line, a 6px gap and one control line, so the labels share a line. */

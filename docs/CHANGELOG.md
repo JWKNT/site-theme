@@ -1,5 +1,9 @@
 # Change record
 
+## 2026-11-29 — Plainer translation readers
+
+- The owner asked to take text and a line out of the translation readers. The reader control row has no rule under it. The readers themselves drop their summary line, counts and footer, and hide their control labels from sight but keep them for screen readers.
+
 ## 2026-11-19 — Omnifactory identity
 
 - Add `omnifactory`: a cog with six square teeth around a square casing, for the Omnifactory page. It has a masthead mark, a favicon and a link preview card.
