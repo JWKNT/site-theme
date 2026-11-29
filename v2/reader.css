@@ -149,7 +149,7 @@ mark { padding: 0; background: var(--mark); color: inherit; }
 .glossary-intro h1 { margin: 0; font-size: 1.75rem; font-weight: 700; }
 .glossary-intro p { margin: 6px 0 0; color: var(--muted); }
 .glossary-count { flex: none; font: var(--text-ui, .875rem)/1.4 var(--ui, var(--serif)); }
-.glossary-controls { display: grid; grid-template-columns: minmax(190px, .65fr) minmax(260px, 1.35fr); gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.glossary-controls { display: grid; grid-template-columns: minmax(190px, .65fr) minmax(260px, 1.35fr); align-items: end; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .glossary-controls label,
 .glossary-chapter-control { display: grid; gap: 4px; color: var(--muted-strong); font: 500 var(--text-ui, .875rem)/1.4 var(--ui, var(--serif)); }
 .glossary-controls .control-label { font: inherit; font-variant: normal; letter-spacing: 0; text-transform: none; }
