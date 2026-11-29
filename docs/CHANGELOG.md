@@ -1,5 +1,9 @@
 # Change record
 
+## 2026-11-29 — No footers, subtitles or visible labels for self-evident controls
+
+- The owner asked for the changes made on the genetic profile and the translation readers on every other page. Decision 044 records the rule. The philosophy, the writing policy, the design and QA skills and the controls example follow it, and the design system, components and philosophy pages lose their subtitles.
+
 ## 2026-11-29 — Plainer translation readers
 
 - The owner asked to take text and a line out of the translation readers. The reader control row has no rule under it. The readers themselves drop their summary line, counts and footer, and hide their control labels from sight but keep them for screen readers.

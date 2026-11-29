@@ -146,7 +146,7 @@ retains its own grouped/searchable chapter context; do not stack this enhancemen
 on top of it.
 
 ```html
-<label class="ui-field" for="detail">Detail
+<label class="ui-field" for="detail"><span class="sr-only">Detail</span>
   <select id="detail" name="detail" data-ui-select>
     <option value="broad">Broad overview</option>
     <option value="detailed">Detailed populations</option>

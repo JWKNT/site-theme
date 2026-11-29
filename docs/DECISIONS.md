@@ -1,5 +1,14 @@
 # Design decisions
 
+## 044 — No footers, subtitles or visible labels for self-evident controls (2026-11-29)
+
+**Evidence:** The owner asked to remove the notes under the headings and the footer of the genetic profile, and the summary line, counts, control labels and footer of the translation readers, then to make the same changes on every other page. The removed text repeated what the page showed or was provenance that the reader does not need on the page.
+
+**Decision:** A page has no footer, no subtitle under a heading, no kicker and no line of counts or dates that sums up the page. A control whose purpose shows (a search field with a placeholder, a menu that shows its choice) keeps its label for screen readers only, with `.sr-only`. Source links, credits and licence notices go in the repository README.
+
+**Tradeoff:** Credits and licence notices are no longer on the pages. A reader who wants them finds them in the repository. A control that does not explain itself, such as a slider or a number field, keeps its visible label.
+
+
 ## 043 — A link preview on every page (2026-11-13)
 
 **Evidence:** The owner asked that every page of jehlp.net have a proper preview when its link is shared in Teams, Discord or Slack: an image or icon with words that suit the page. A crawl of 1,184 published pages found none with a complete preview. Most had no image, and the Readers pages had no preview tags at all.

@@ -146,8 +146,8 @@ Where a theme button is authored, wrap both in `.site-utility-pair`. The control
 fills missing markup and relocates cached first-release footer links to the
 header. Only pages without any existing header receive a small in-flow utility
 header. Readers retains its original Contents/Search mobile toolbar, with Home
-in the page-top controls. Keep GitHub Source links out of headers; useful provenance
-may remain with the material or in the footer.
+in the page-top controls. Keep GitHub Source links out of headers. Pages have no footer:
+keep provenance with the material or in the repository README.
 
 Use the opt-in identity header in `COMPONENTS.md`: one relevant transparent PNG
 as `img.site-mark` at 32px with empty `alt`, a serif title, and only useful local

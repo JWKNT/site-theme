@@ -20,7 +20,9 @@ Use the shared design with a layout that suits each page.
   Use restrained blue for focus, selection, and meaningful state.
 - Use thin rules to show structure. Add decoration only when the material needs a boundary, depth indicator, or transition.
   This restriction includes cards, shadows, rounded containers, gradients, and animation.
-- Keep controls square, compact, clearly labeled, and near the content they affect.
+- Keep controls square, compact, and near the content they affect.
+  Give every control a label for screen readers. Show the label only when the control does not explain itself:
+  a search field with a placeholder or a menu that shows its choice needs no visible label. Use `.sr-only`.
   Give equivalent dropdowns the same appearance and keyboard behavior.
   Remove duplicate controls that have the same function in the same context.
 - Use bold Palatino, ordinary case, and modest negative tracking for interface titles.
@@ -130,7 +132,7 @@ Use GitHub account names only in source links where they form part of the destin
 
 Keep GitHub “Source” links out of page headers.
 The masthead contains identity, project-local navigation, and essential controls.
-Useful source provenance can remain with the material or in the footer.
+Pages have no footer. Keep source links, credits and licence notices in the repository README, or with the material when the reader needs them.
 
 ## Give every page a link preview
 
@@ -182,7 +184,8 @@ Accuracy does not need length. Remove each section that the reader can do withou
 
 Do not label what the page already shows. AI writing adds labels, footnotes and descriptors where the page is already clear.
 Remove a line that repeats what a title, a control or the layout shows.
-Keep a note only when the reader needs it: a limit of the data, a legal notice, or an instruction for an unfamiliar tool.
+A page has no subtitle under a heading, no kicker above it, no line of counts or dates that sums up the page, and no footer.
+Keep a note only when the reader needs it: a limit of the data or an instruction for an unfamiliar tool.
 
 Use ASD-STE100 Issue 9 for original explanations, instructions, help, and interface text.
 Follow [the writing policy](docs/WRITING-STYLE.md).
