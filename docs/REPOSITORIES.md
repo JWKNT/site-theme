@@ -36,6 +36,7 @@ The current sweep includes every public Pages app in the account. Added inventor
 | `omniscient-readers-viewpoint` | `JWKNT/omniscient-readers-viewpoint` | `https://jehlp.net/omniscient-readers-viewpoint/` | Static · `main` root; `tools/build_data.py` reads the translation project in `readers/data/orv`. The Korean text stays in the ignored `data/source/` |
 | `pokemon-reborn` | `JWKNT/pokemon-reborn` | `https://jehlp.net/pokemon-reborn/` | `npm run build` · `main` root; curated public import of the private `reborn` checkout via `npm run import` |
 | `omnifactory` | `JWKNT/omnifactory` | `https://jehlp.net/omnifactory/` | `npm run build` · `main` root; public notes log of the Omnifactory run |
+| `notes` | `JWKNT/notes` | `https://jehlp.net/notes/` | `node build.mjs` in `rh/page`, then `node tools/publish.mjs` · `main` root; mathematical notes, first the Riemann hypothesis notes at `/notes/rh/` |
 
 The media repositories contain recordings, not independent UI surfaces. The private
 `site` checkout has Pages disabled and unrelated user edits; it is not a release

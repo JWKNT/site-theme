@@ -1,5 +1,9 @@
 # Change record
 
+## 2026-12-09 — Notes identity
+
+- Add `notes`: a ruled margin with three lines of text and a note beside them, for the Notes pages, which start with the notes on the Riemann hypothesis at `/notes/rh/`. It has a masthead mark, a favicon and a link preview card.
+
 ## 2026-11-29 — No footers, subtitles or visible labels for self-evident controls
 
 - The owner asked for the changes made on the genetic profile and the translation readers on every other page. Decision 044 records the rule. The philosophy, the writing policy, the design and QA skills and the controls example follow it, and the design system, components and philosophy pages lose their subtitles.
