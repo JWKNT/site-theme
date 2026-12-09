@@ -1,5 +1,9 @@
 # Change record
 
+## 2026-12-09 — Formula tables in Safari
+
+- Safari spread the parts of a table cell or an aligned line of a formula apart, so formulas over several lines were garbled. The cause was the prefixed alignment values `-webkit-right` and `-webkit-left` on Temml's cells. `components.css` now gives them to Chromium only, as Temml's own style sheet does. Checked in WebKit, Chromium and Firefox.
+
 ## 2026-12-09 — Notes identity
 
 - Add `notes`: a ruled margin with three lines of text and a note beside them, for the Notes pages, which start with the notes on the Riemann hypothesis at `/notes/rh/`. It has a masthead mark, a favicon and a link preview card.

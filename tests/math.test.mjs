@@ -13,7 +13,9 @@ test('the component layer owns one math face and a scrolling display block', () 
   assert.match(css, /\.ui-math-char \{ font-family: var\(--math\)/);
   assert.match(css, /\.ui-equation \{[^}]*overflow-x: auto/);
   assert.match(css, /@media print \{[\s\S]*\.ui-code, \.ui-equation \{ overflow: visible; \}/);
-  assert.match(css, /math \.tml-right \{ text-align: right; text-align: -webkit-right; \}/);
+  assert.match(css, /\nmath \.tml-right \{ text-align: right; \}\n/);
+  // WebKit garbles a cell that has the prefixed value, so only Chromium may get it.
+  assert.match(css, /@supports \(not \(-webkit-backdrop-filter: blur\(1px\)\)\) and \(not \(-moz-appearance: none\)\) \{\n  math \.tml-right \{ text-align: -webkit-right; \}/);
 });
 
 test('the math font is a real OpenType file with its notices beside it', () => {

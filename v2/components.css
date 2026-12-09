@@ -78,8 +78,13 @@ math { font-family: var(--math); font-size: 1.06em; }
 .ui-equation math { display: block; width: max-content; min-width: 100%; font-size: 1.12em; math-style: normal; }
 .ui-equation:focus-visible { outline: 2px solid var(--blue, #35567a); outline-offset: 4px; }
 /* Temml output needs these rules: cell alignment, equation rows and small italic corrections. */
-math .tml-right { text-align: right; text-align: -webkit-right; }
-math .tml-left { text-align: left; text-align: -webkit-left; }
+math .tml-right { text-align: right; }
+math .tml-left { text-align: left; }
+/* Chromium needs the prefixed values. WebKit must not get them: it then spreads the parts of a cell apart. */
+@supports (not (-webkit-backdrop-filter: blur(1px))) and (not (-moz-appearance: none)) {
+  math .tml-right { text-align: -webkit-right; }
+  math .tml-left { text-align: -webkit-left; }
+}
 mtable.tml-jot > mtr > mtd { padding-block: .7ex; }
 .tml-sml-pad { padding-left: .05em; }
 .tml-med-pad { padding-left: .1em; }
