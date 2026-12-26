@@ -42,6 +42,42 @@
     update();
     return update;
   });
+  // Use the same palette properties for the example, the calculation and
+  // the clipboard. Keep low-contrast pairs confined to the sample letters.
+  const pair = document.querySelector('.color-pair');
+  const text = pair.querySelector('#pair-text');
+  const paper = pair.querySelector('#pair-paper');
+  const sample = pair.querySelector('.pair-sample');
+  const ratio = pair.querySelector('output');
+  for (const token of document.querySelectorAll('.theme-palette code')) {
+    const key = token.textContent;
+    text.add(new Option(key, key));
+    paper.add(new Option(key, key));
+  }
+  text.value = '--blue';
+  paper.value = '--paper';
+  // The design system uses six-digit sRGB tokens in both modes.
+  function luminance(hex) {
+    if (!/^#[a-f0-9]{6}$/i.test(hex)) return NaN;
+    const [r,g,b] = hex.slice(1).match(/../g).map(byte => {
+      const c = parseInt(byte,16) / 255;
+      return c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4;
+    });
+    return r * .2126 + g * .7152 + b * .0722;
+  }
+  function showPair() {
+    sample.style.color = 'var(' + text.value + ')';
+    sample.style.backgroundColor = 'var(' + paper.value + ')';
+    const a = luminance(styles.getPropertyValue(text.value).trim());
+    const b = luminance(styles.getPropertyValue(paper.value).trim());
+    const value = (Math.max(a,b) + .05) / (Math.min(a,b) + .05);
+    ratio.value = Number.isFinite(value) ? value.toFixed(2) + ' ∶ 1' : 'Unavailable';
+  }
+  pair.hidden = false;
+  pair.addEventListener('change', showPair);
+  window.JehlpUI?.enhance(pair);
+  updates.push(showPair);
+  showPair();
   new MutationObserver(() => updates.forEach(update => update()))
     .observe(root, { attributes: true, attributeFilter: ['data-theme'] });
 })();

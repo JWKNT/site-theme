@@ -17,6 +17,12 @@ Before a shared v2 release, review available consumers outside the archive, incl
 
 Prepare a concrete release plan and commits. Push or deploy only when included in the user's current authorization; a local preparation request does not authorize publication. Before a push, check the link preview of each new or changed page with `node <site-theme>/tools/check-embeds.mjs <files>`. After an authorized deploy, verify the actual public routes, stylesheet/script asset responses, canonical metadata, the link previews (`check-embeds.mjs https://jehlp.net/<site>/ --crawl`) and a representative interaction. If routing ownership is unclear, report the precise unresolved setting rather than guessing or rewriting remotes.
 
+For a review of many sites, check local HTML first. Use one public check at a time.
+Give `--crawl` a project directory such as `https://jehlp.net/puzzles/`. Home links stay outside that directory.
+Use explicit URLs for individual pages. A crawl from `https://jehlp.net/` can reach every linked project.
+If the server returns HTTP 429, stop public checks and wait before you resume.
+Use a single set of results across parallel reviews.
+
 ## Original technical writing
 
 For original prose, use `jehlp-technical-writing` and `docs/WRITING-STYLE.md`.

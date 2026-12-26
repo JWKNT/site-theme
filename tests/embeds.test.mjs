@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { check, head } from '../tools/check-embeds.mjs';
+import { check, head, insideProject } from '../tools/check-embeds.mjs';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
@@ -25,4 +25,16 @@ test('the rule is in the philosophy, the component contract and the release and 
   for (const file of ['PHILOSOPHY.md', 'philosophy.html']) assert.match(read(file), /link preview[\s\S]*check-embeds\.mjs/i, file);
   assert.match(read('docs/COMPONENTS.md'), /## Link preview[\s\S]*og:image[\s\S]*twitter:card/);
   for (const skill of ['jehlp-pages-release', 'jehlp-site-qa', 'jehlp-site-design']) assert.match(read(`skills/${skill}/SKILL.md`), /check-embeds\.mjs/, skill);
+});
+
+test('a project crawl cannot follow Home or another project with a similar path', () => {
+  for (const start of ['/puzzles/', '/puzzles', '/puzzles/index.html']) {
+    const base = new URL(start, 'https://jehlp.net');
+    for (const path of ['/puzzles/', '/puzzles/example/', '/puzzles/example/index.html']) {
+      assert.ok(insideProject(new URL(path, base), base), path);
+    }
+    for (const path of ['/', '/links/', '/puzzles-other/', '/puzzles/../notes/', 'https://example.com/puzzles/']) {
+      assert.ok(!insideProject(new URL(path, base), base), path);
+    }
+  }
 });

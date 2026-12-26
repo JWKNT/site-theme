@@ -144,3 +144,22 @@
 .symbol-set img { flex:none; }
 .symbol-set a:is(:hover,:focus-visible) { color:var(--blue); text-decoration:underline; text-underline-offset:.25em; }
 @media screen { :root[data-theme="dark"] .symbol-set img { filter:invert(1); } }
+
+/* Compare the reference colors without changing a reader's active theme. */
+.color-pair:not([hidden]) {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.85rem;
+  margin-top:1.25rem; padding-block:.9rem; border-block:1px solid var(--line);
+  font:var(--text-ui)/1.4 var(--ui); color:var(--muted-strong);
+}
+.pair-sample {
+  display:grid; place-items:center; width:5rem; min-height:4.25rem;
+  font:2.6rem/1 var(--reading); border:1px solid var(--line);
+}
+.color-pair label { flex:1 0 min(100%, 8rem); min-width:0; }
+.color-pair .ui-select, .color-pair select { display:block; width:100%; margin-top:.3rem; }
+.color-pair .ui-select select { margin-top:0; }
+.color-pair output {
+  display:flex; align-items:center; margin-top:.3rem; min-height:var(--control-size);
+  font:var(--text-ui)/1.4 var(--mono); color:var(--ink);
+}
+@media print { .color-pair:not([hidden]) { display:none; } }

@@ -3,15 +3,15 @@
 // apps read, without running scripts, when someone shares a link. See "Link preview" in
 // docs/COMPONENTS.md.
 //
-//   node tools/check-embeds.mjs https://jehlp.net/puzzles/ --crawl     every page that the links reach
+//   node tools/check-embeds.mjs https://jehlp.net/puzzles/ --crawl     linked pages under /puzzles/
 //   node tools/check-embeds.mjs index.html tools/ ...                   local HTML files and folders
 //   --json=out.json writes the results; --no-images does not download the images.
-import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { realpathSync, readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { inflateSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
-const main = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
+const main = process.argv[1] && existsSync(process.argv[1]) && fileURLToPath(import.meta.url) === realpathSync(process.argv[1]);
 const args = main ? process.argv.slice(2) : [];
 const noImages = args.includes('--no-images');
 const crawl = args.includes('--crawl');
@@ -91,12 +91,14 @@ export function size(buf) {
   return { type: 'unknown' };
 }
 
+let limited = false;
 const images = new Map();
 async function image(url) {
   if (!images.has(url)) {
     images.set(url, (async () => {
       try {
         const res = await fetch(url, { redirect: 'follow' });
+        if (res.status === 429) limited = true;
         if (!res.ok) return { error: 'HTTP ' + res.status };
         return { ...size(await res.arrayBuffer()), contentType: res.headers.get('content-type') };
       } catch (e) { return { error: e.message }; }
@@ -159,10 +161,20 @@ function htmlFiles(path) {
   return readdirSync(path).filter((name) => !/^(\.|node_modules$)/.test(name)).flatMap((name) => htmlFiles(join(path, name)));
 }
 
-const seen = new Set(), queue = [], results = [];
+// Home and related links can lead outside the project being checked. A
+// directory URL scopes the traversal to that directory, including descendants.
+export function insideProject(candidate, start) {
+  const directory = start.pathname.endsWith('.html') ? new URL('.', start).pathname :
+    start.pathname.replace(/\/?$/, '/');
+  return candidate.origin === start.origin && candidate.pathname.startsWith(directory);
+}
+
+const seen = new Set(), queue = [], results = [], roots = [];
 for (const s of starts) {
+  if (limited) break;
   if (existsSync(s)) {
     for (const file of htmlFiles(s)) {
+      if (limited) break;
       const html = readFileSync(file, 'utf8');
       if (!skip(html)) results.push(await check(file, html));
     }
@@ -170,14 +182,16 @@ for (const s of starts) {
   }
   const u = new URL(s, ORIGIN);
   u.hash = '';
+  roots.push(u);
   queue.push(u.href);
   seen.add(u.href);
 }
-while (queue.length) {
-  const batch = queue.splice(0, 8);
+while (queue.length && !limited) {
+  const batch = queue.splice(0, 2);
   await Promise.all(batch.map(async (url) => {
     let res;
     try { res = await fetch(url, { redirect: 'follow' }); } catch (e) { results.push({ url, problems: ['fetch failed: ' + e.message] }); return; }
+    if (res.status === 429) limited = true;
     if (!res.ok) { results.push({ url, problems: ['HTTP ' + res.status] }); return; }
     if (!(res.headers.get('content-type') || '').includes('text/html')) return;
     const html = await res.text();
@@ -189,13 +203,14 @@ while (queue.length) {
       u.hash = '';
       if (u.search && !/[?&](chapter|dataset)=/.test(u.search)) u.search = '';
       if (u.search) continue;   // query views are the same page for an unfurler
-      if (!pageLike(u) || seen.has(u.href)) continue;
+      if (!pageLike(u) || seen.has(u.href) || !roots.some(start => insideProject(u, start))) continue;
       seen.add(u.href);
       queue.push(u.href);
     }
   }));
 }
 if (main) {
+  if (limited) console.error('HTTP 429. The check stopped early. Wait before you try again.');
   results.sort((a, b) => a.url.localeCompare(b.url));
   if (jsonOut) (await import('node:fs')).writeFileSync(jsonOut, JSON.stringify(results, null, 1));
   const bad = results.filter((r) => r.problems.length);

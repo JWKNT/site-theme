@@ -61,7 +61,7 @@ Put them in the `head` of every page, after the canonical link. A not-found page
 - The image is the card of the subject symbol: an opaque 600px square, made by `tools/make_cards.py` from `v2/symbols/`. A site that keeps its own mark makes its card with `python3 tools/make_cards.py mark.svg card.png`.
 - A page whose subject is a picture can show it: a painting, a puzzle diagram. Use an opaque PNG or JPEG of 200px or more on each side. A picture at least 1.3 times as wide as it is high uses `summary_large_image`; a card or a narrower picture uses `summary`.
 - Do not use SVG or a transparent PNG: many apps cannot show SVG, and some fill transparency with black.
-- `node tools/check-embeds.mjs <files or folders>` checks local pages; `node tools/check-embeds.mjs https://jehlp.net/<site>/ --crawl` checks the published pages that the links reach.
+- `node tools/check-embeds.mjs <files or folders>` checks local pages; `node tools/check-embeds.mjs https://jehlp.net/<site>/ --crawl` checks linked pages within the named directory. A crawl from the domain root can reach every linked project.
 
 ## Behavior contracts
 

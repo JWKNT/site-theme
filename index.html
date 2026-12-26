@@ -22,8 +22,8 @@
     <link rel="stylesheet" href="v2/base.css?v=20261102-code">
     <link rel="stylesheet" href="v2/components.css">
     <script src="v2/components.js" defer></script>
-    <script src="v2/palette.js" defer></script>
-    <link rel="stylesheet" href="v2/docs.css?v=20261225-symbols">
+    <script src="v2/palette.js?v=20261226-proof" defer></script>
+    <link rel="stylesheet" href="v2/docs.css?v=20261226-proof">
   </head>
   <body data-site-tone="blue">
     <a class="skip-link" href="#theme-doc">Skip to content</a>
@@ -61,6 +61,12 @@
             <li style="--sample: var(--tone-plum)"><code>--tone-plum</code></li>
             <li style="--sample: var(--tone-teal)"><code>--tone-teal</code></li>
           </ul>
+          <div class="color-pair" hidden>
+            <span class="pair-sample" aria-hidden="true">Ag</span>
+            <label>Text<select data-ui-select id="pair-text"></select></label>
+            <label>Paper<select data-ui-select id="pair-paper"></select></label>
+            <div>Contrast<output for="pair-text pair-paper" aria-label="Contrast ratio"></output></div>
+          </div>
         </section>
         <section>
           <h2>Principles</h2>
