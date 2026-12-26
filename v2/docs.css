@@ -128,3 +128,19 @@
   stroke-linejoin:round;
   stroke-linecap:round;
 }
+
+.symbol-set { grid-column:1/-1; }
+.symbol-set p { margin:0 0 .9rem; color:var(--muted-strong); font:var(--text-ui)/1.4 var(--ui); }
+.theme-doc .symbol-set ul {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%,12.5rem),1fr));
+  column-gap:1.5rem;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.symbol-set li, .symbol-set li + li { margin:0; border-bottom:1px solid var(--line); }
+.symbol-set a { display:flex; align-items:center; min-height:100%; gap:.9rem; padding:1rem 0; color:var(--ink); font:1rem/1.35 var(--ui); text-decoration:none; }
+.symbol-set img { flex:none; }
+.symbol-set a:is(:hover,:focus-visible) { color:var(--blue); text-decoration:underline; text-underline-offset:.25em; }
+@media screen { :root[data-theme="dark"] .symbol-set img { filter:invert(1); } }

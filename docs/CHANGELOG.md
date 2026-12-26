@@ -1,5 +1,9 @@
 # Change record
 
+## 2026-12-25 — Site symbols
+
+- The [symbol gallery](https://jehlp.net/site-theme/#symbols) pairs each of the 25 masthead marks with its name. Select a mark to save its original SVG.
+
 ## 2026-12-25 — Third desktop review
 
 - Remove Links and Riemann Hypothesis Notes from the homepage and search. Keep their direct addresses active.

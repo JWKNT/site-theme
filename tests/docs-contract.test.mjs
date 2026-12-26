@@ -39,3 +39,12 @@ test('each principle has a distinct link and a decorative drawing', () => {
   assert.equal(new Set(headings.map(m => m[1])).size, headings.length);
   for (const [, id, target] of headings) assert.equal(id, target);
 });
+
+test('the reference offers the original SVG for each symbol, once', () => {
+  const root = new URL('../', import.meta.url);
+  const html = readFileSync(new URL('index.html', root), 'utf8');
+  const { assets } = JSON.parse(readFileSync(new URL('v2/marks/manifest.json', root), 'utf8'));
+  const files = [...html.matchAll(/href="(v2\/symbols\/[^"]+\.svg)" download/g)].map(match => match[1]);
+  assert.deepEqual(files.sort(), assets.map(a => 'v2/symbols/' + a.id + '.svg').sort());
+  for (const path of files) assert.match(readFileSync(new URL(path, root), 'utf8'), /<svg /);
+});
