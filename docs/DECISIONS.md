@@ -1,5 +1,13 @@
 # Design decisions
 
+## 046 — Keep comparisons on the same scale (2026-12-26)
+
+A font is hard to compare once its sample scrolls out of view. Two bars of the same length can also suggest equal values when each row has a different scale.
+
+In Style Library, use the same text and size for the pinned font and each visible sample. In Profile and Cookie Clicker, use the same scale for the values in each comparison. Keep the numbers visible. Leave a missing value distinct from zero.
+
+A fixed sample takes up reading space. Let it scroll with the page when the controls and sample take more than 40% of the viewport height. Recheck this limit when the toolbar changes.
+
 ## 045 — Use wide screens for related material (2026-12-25)
 
 The homepage put nine game links opposite one art link. At 1440 × 900, reaching the last groups took almost a second screen. The tour index also left its right margin empty while the paper links added height below each description.

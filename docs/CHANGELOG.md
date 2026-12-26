@@ -1,5 +1,12 @@
 # Change record
 
+## 2026-12-26 — Fifth desktop review
+
+- Show direct page matches above the homepage search results. Group reader matches by chapter and keep the selected reading mode when you open a passage.
+- Compare two fonts in Style Library or two colors in Site Theme. Give long titles the full header width at large text sizes.
+- Limit the [preview checker](../tools/check-embeds.mjs) to the selected directory. Stop the check when the server returns HTTP 429.
+- The [release record](VALIDATION-2026-12-26-FIFTH.md) lists the changes and Pages builds for all 26 sites.
+
 ## 2026-12-25 — Fourth desktop review
 
 - Show matching passages with their source symbols. Keep new reading aids, charts and recording previews beside the material they describe.

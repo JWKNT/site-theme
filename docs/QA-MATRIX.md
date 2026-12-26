@@ -10,6 +10,10 @@ fresh generated build; the archived `_site` is stale after source edits.
 | --- | --- | --- |
 | All affected sites | 390px and 1440px, light/dark, keyboard, 200% text | No clipped primary labels or document-wide overflow; visible focus; first useful task stays apparent |
 | Page identity | PNG loaded at 32px in both modes; long title and 200% text | Relevant transparent image, empty alt, reserved dimensions; no Unicode masthead stand-in |
+| Narrow headers | At 390px, enlarge the text to 200%. Try a page with a symbol, a long title and both controls. | The title can wrap below the symbol. Home and theme stay separate. Words do not break into a column of letters. |
+| Direct search links | Press / on the homepage and type ai. Try erdos, a quoted phrase and a site filter. | The two AI pages appear above the results for ai. The accent in Erdős is optional. A quoted phrase or a site filter hides the shortcuts. |
+| Font comparison | Pin a loaded font. Change the sample, size and family filter. Scroll, replace the pinned font and unpin it. | The same sample and size appear in both places. The filter can hide the original row. The pinned sample stays available. |
+| Palette comparison | Select the same color for both roles. Try two different colors and switch theme. | Equal colors give a ratio of 1 to 1. Both the sample and the ratio use the active theme. |
 | Single-choice dropdown | Open/choose; Arrow/Home/End/typeahead then Enter; Escape/Tab; reset and programmatic change | Reader-like sizing; native value/events synchronized; visible focus; disabled options skipped; native fallback without enhancement |
 | Touch utility alignment | Coarse-pointer device/emulation, light/dark; compare mask centers as well as 44px target boxes | Home and theme keep the same layout/display and first icon track, including empty versus text fallback labels; ordinary navigation keeps touch sizing. Desktop zoom alone does not exercise pointer media queries |
 | Shared theme | Saved/system/legacy preference, cross-tab change/clear, blocked storage | Correct palette, control name/state and icon; no exceptions |
