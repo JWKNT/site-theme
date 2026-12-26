@@ -20,7 +20,7 @@
     <link rel="icon" href="v2/favicons/site-theme.png" type="image/png">
     <script src="v2/theme.js?v=20260930-header-home"></script>
     <link rel="stylesheet" href="v2/base.css?v=20261102-code">
-    <link rel="stylesheet" href="v2/docs.css?v=20261225-reference2">
+    <link rel="stylesheet" href="v2/docs.css?v=20261225-reference3">
   </head>
   <body data-site-tone="blue">
     <a class="skip-link" href="#philosophy">Skip to content</a>
@@ -32,12 +32,12 @@
       <header>
         <h1>Philosophy</h1>
       </header>
-      <section>
-        <h2>Start with the material</h2>
+      <section id="material">
+        <h2><a href="#material"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M4 6Q10 4 16 8Q22 4 28 6V26Q22 24 16 28Q10 24 4 26ZM16 8V28M8 11L12 12M8 16L12 17M20 12L24 11"/></svg>Start with the material</a></h2>
         <p>Keep long passages to 66–72 characters per line. Group related entries in an archive. Put a tool’s controls beside the values they change.</p>
       </section>
-      <section>
-        <h2>Type and controls</h2>
+      <section id="type">
+        <h2><a href="#type"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M4 10V5H22V10M13 5V26M9 26H17M19 17V14H29V17M24 14V26M22 26H26"/></svg>Type and controls</a></h2>
         <ul>
           <li>Prefer text, whitespace, and alignment before containers or decoration.</li>
           <li>Use Wrenfold Text for reading content and article headings. Use Georgia for ordinary interface text and Palatino for interface headings. Use monospace for values, identifiers, shortcuts, and compact status. Reserve sans serif for very small chart labels.</li>
@@ -47,59 +47,59 @@
           <li>Keep titles near the material they identify.</li>
         </ul>
       </section>
-      <section>
-        <h2>Page structure</h2>
+      <section id="structure">
+        <h2><a href="#structure"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M4 4H28V28H4ZM4 10H28M19 10V28M8 15H15M8 20H15M8 24H12M22 15H25"/></svg>Page structure</a></h2>
         <p>Use section headings to help readers find a passage. Put a figure or reference beside the paragraph that uses it. When the text column becomes too narrow, move the figure into the text.</p>
         <p>Justify text by default. The shared stylesheet aligns paragraphs to both edges and hyphenates them, so that the word spacing stays even. Headings, controls, tables, code and captions keep their own alignment.</p>
         <p>Use one ruled ornament for a major subject change. Choose a small symbol that suits the material. Remove adjacent section and disclosure rules to prevent duplicate lines.</p>
       </section>
-      <section>
-        <h2>Puzzle sheets</h2>
+      <section id="puzzles">
+        <h2><a href="#puzzles"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M4 4H28V28H4ZM12 4V28M20 4V28M4 12H28M4 20H28M6 6L10 10M6 10L10 6M22 22L26 26M22 26L26 22M13 17L16 19L19 14"/></svg>Puzzle sheets</a></h2>
         <p>Put one PNG-centered divider before the main puzzle unit, after all rules and worked examples. Keep its introduction, solve links, and grids together below the line. Choose this boundary by meaning. The first image does not necessarily start the main puzzle. Align the divider with the layout.</p>
         <p>Use a transition ornament that differs from the masthead logo. A thin, square-edged sheet can group the main solve links, grids, and references. Use the divider as its top edge. Keep examples outside the sheet. Preserve original diagram colors. Avoid shadows and excessive inset.</p>
         <p>Group actual solve actions together. Keep post-grid links in place and preserve the prose structure.</p>
       </section>
-      <section>
-        <h2>Search and comparison</h2>
+      <section id="search">
+        <h2><a href="#search"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M22 13A9 9 0 1 0 4 13A9 9 0 1 0 22 13M20 20L28 28M9 16V13M13 16V8M17 16V11"/></svg>Search and comparison</a></h2>
         <p>Keep filters near the results. Show how to clear them when a search finds no matches.</p>
         <p>Choose one collection layout. Use compact paginated rows in the page flow, with optional details. For a comparison matrix, use a named overflow region. Do not combine pagination with a table that scrolls internally in both directions. Show sort direction in headings. Explain primary and secondary sorting in advanced controls, without unexplained digits.</p>
       </section>
-      <section>
-        <h2>Site and project symbols</h2>
+      <section id="symbols">
+        <h2><a href="#symbols"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3L19 12L28 16L19 20L16 29L13 20L4 16L13 12ZM24 5V10M21.5 7.5H26.5"/></svg>Site and project symbols</a></h2>
         <p>The theme controls the palette, type roles, focus behavior, accessibility helpers, standard page frames, transitions, and color modes. Each site keeps the layouts and visualizations that its subject requires.</p>
         <p>Pair each masthead title with a small abstract subject symbol. Do not use a Unicode glyph or emoji. Generate compatible transparent PNGs from the SVG geometry. Use black on paper and white on charcoal. The title supplies the name. Favicons use the same geometry in white on a circular black field. The site favicon shows the seal as the homepage draws it, in ink on a paper circle with the accent point.</p>
         <p>The site itself uses the Ruffle seal, icon i0063 of the style library. The homepage has one title: the seal, with the owner’s introduction beside it. One clear rule separates the introduction from the categories. The Home link in each header draws an open door, because a homepage is the way in. Do not draw Home as a house.</p>
       </section>
-      <section>
-        <h2>Link previews</h2>
+      <section id="previews">
+        <h2><a href="#previews"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M3 5H29V27H3ZM7 10H17V21H7ZM20 11H25M20 16H25M20 21H23M7 19L11 14L15 19"/></svg>Link previews</a></h2>
         <p>Discord, Slack, Teams and other apps show a preview when someone shares a link: a title, a description and an image. They read the tags in the head of the page. They do not run scripts.</p>
         <p>Give every page the complete set of tags, with a title that names the page and a description that says what is on it. The image is the subject card of the site: its symbol in ink on an opaque square of paper. A page that is a picture, such as a painting or a puzzle, can show that picture. When you add or change a page, check its preview with <code>tools/check-embeds.mjs</code>.</p>
       </section>
-      <section>
-        <h2>Mark what the owner wrote</h2>
+      <section id="human-mark">
+        <h2><a href="#human-mark"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M4 3H9V29H4M24 10A3 3 0 1 0 18 10A3 3 0 1 0 24 10M14 25Q14 16 21 16Q28 16 28 25"/></svg>Mark what the owner wrote</a></h2>
         <p>AI writes and programs jehlp.net under the owner’s supervision. The human mark identifies the exceptions: a square bracket in the right margin of a passage, with a human figure beside it.</p>
         <p>Put the mark only on text that the owner wrote. Do not put it on text that AI wrote. Keep the owner’s words exactly. Do not apply the technical writing rules to them. The homepage introduction explains the mark and carries it.</p>
       </section>
-      <section>
-        <h2>Show code as code</h2>
+      <section id="code">
+        <h2><a href="#code"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M10 9L3 16L10 23M22 9L29 16L22 23M19 4L13 28"/></svg>Show code as code</a></h2>
         <p>Show source code and structured data in monospace, with the shared syntax palette. Calculate the highlighting during the build. Do not load a highlighter in the browser.</p>
         <p>The palette uses the theme tones: muted comments, blue keywords, and quiet hues for strings, numbers, and names. Color helps the reader to parse code. It does not decorate the page. Keep the exact source text. Put long collections of listings in native disclosures.</p>
       </section>
-      <section>
-        <h2>Show mathematics as mathematics</h2>
+      <section id="math">
+        <h2><a href="#math"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M26 10V5H7L16 16L7 27H26V22M17 5H5M5 27H17"/></svg>Show mathematics as mathematics</a></h2>
         <p>Typeset formulas as native MathML during the build, with the shared math font. Do not load a typesetter in the browser. Do not put a formula in an image.</p>
       </section>
-      <section>
-        <h2>Say what a result means, then stop</h2>
+      <section id="results">
+        <h2><a href="#results"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M3 26H29M5 23V6M8 21L14 13L20 16L28 6M23 6H28V11"/></svg>Say what a result means, then stop</a></h2>
         <p>An explainer answers one question: what does this statement mean? It assumes school arithmetic, defines each term at first use and works through numbers. It does not show the proof. It has no section headings, summaries, status lines, history or source list.</p>
         <p>Link a source on the words that state the result. Remove each sentence that the reader can do without. A claim of proof is not a confirmed proof. Keep the words for each exact.</p>
       </section>
-      <section>
-        <h2>Accessibility</h2>
+      <section id="accessibility">
+        <h2><a href="#accessibility"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M18.5 6A2.5 2.5 0 1 0 13.5 6A2.5 2.5 0 1 0 18.5 6M4 11Q16 15 28 11M16 13V19M10 28L16 19L22 28"/></svg>Accessibility</a></h2>
         <p>Support keyboard use and visible focus. Give controls useful labels and live status. Respect reduced motion. Keep text legible in light and dark modes. On narrow screens, simplify the layout without hiding essential content.</p>
       </section>
-      <section>
-        <h2>Test different sizes</h2>
+      <section id="sizes">
+        <h2><a href="#sizes"><svg class="principle" aria-hidden="true" viewBox="0 0 32 32"><path d="M17 22H3V5H27V10M12 22V27M8 27H16M20 13H29V28H20ZM24 25H25"/></svg>Test different sizes</a></h2>
         <p>Review empty and realistic states. Test narrow and wide viewports, both color modes, and keyboard focus. Test the largest plausible collection. Remove unnecessary interface elements without removing capability.</p>
       </section>
     </main>

@@ -4,6 +4,8 @@
 
 GitHub reported 29 Pages deployments for JWKNT. The following 26 repositories have distinct interfaces in the desktop update. All use the main branch. The paths are relative to [jehlp.net](https://jehlp.net/).
 
+The inventory covers more sites than the homepage. Keep Links and Riemann Hypothesis Notes available at their direct addresses. Omit them from the homepage directory and search. For a full site review, check the Pages inventory as well as the directory.
+
 | Repository | Public route | Publication |
 | --- | --- | --- |
 | `JWKNT.github.io` | `/` | Actions, homepage, Accounts, Skills and search |

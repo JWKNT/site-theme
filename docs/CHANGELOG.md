@@ -1,5 +1,11 @@
 # Change record
 
+## 2026-12-25 — Typography and section links
+
+- Set the same letter pair in each of the four type roles. Use the reading face for the Wrenfold sample.
+- Give each section of the design philosophy a small drawing and a permanent link.
+- Keep the inventory separate from the homepage directory. Links and Riemann Hypothesis Notes now have direct addresses only.
+
 ## 2026-12-25 — Second desktop review
 
 - Fit the homepage on short laptop screens. Keep search and the site filter in reach as results scroll.

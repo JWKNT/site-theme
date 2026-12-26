@@ -30,3 +30,12 @@ test("documentation mastheads are static and omit current-page navigation", () =
     if (filename !== "index.html") assert.match(header, /href="index.html">Design system/);
   }
 });
+
+test('each principle has a distinct link and a decorative drawing', () => {
+  const html = readFileSync(new URL('../philosophy.html', import.meta.url), 'utf8');
+  const headings = [...html.matchAll(/<section id="([^"]+)">\s*<h2><a href="#([^"]+)"><svg class="principle" aria-hidden="true"/g)];
+  assert.ok(headings.length > 0);
+  assert.equal(headings.length, html.match(/<h2>/g).length);
+  assert.equal(new Set(headings.map(m => m[1])).size, headings.length);
+  for (const [, id, target] of headings) assert.equal(id, target);
+});
