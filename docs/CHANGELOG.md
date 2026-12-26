@@ -1,5 +1,11 @@
 # Change record
 
+## 2026-12-25 — Fourth desktop review
+
+- Show matching passages with their source symbols. Keep new reading aids, charts and recording previews beside the material they describe.
+- Restore 185 lines hidden by the Albatross search limit. Add full-chapter and search checks to the [QA matrix](QA-MATRIX.md).
+- The [release record](VALIDATION-2026-12-25-FOURTH.md) links all 26 comparisons and Pages builds.
+
 ## 2026-12-25 — Site symbols
 
 - The [symbol gallery](https://jehlp.net/site-theme/#symbols) pairs each of the 25 masthead marks with its name. Select a mark to save its original SVG.

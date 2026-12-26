@@ -14,6 +14,8 @@ fresh generated build; the archived `_site` is stale after source edits.
 | Touch utility alignment | Coarse-pointer device/emulation, light/dark; compare mask centers as well as 44px target boxes | Home and theme keep the same layout/display and first icon track, including empty versus text fallback labels; ordinary navigation keeps touch sizing. Desktop zoom alone does not exercise pointer media queries |
 | Shared theme | Saved/system/legacy preference, cross-tab change/clear, blocked storage | Correct palette, control name/state and icon; no exceptions |
 | Print | Print preview while dark is active | Dark ink on white; no dark browser controls or invisible text |
+| Chapter readers | Open the longest chapter. Search for a term, clear the search, and switch reading modes. Compare the ordered line identifiers and scene changes with the source. | Each mode shows the complete chapter through its last line. A result limit applies only to search results. |
+| Catalog filters | Combine a name and a style. Switch tabs, return, and clear each filter separately. Try the longest label at 390px with 200% text. | Each tab keeps its own search. Clearing one filter preserves the others. Labels, samples and download links remain visible. |
 | MTL | Mobile contents closed/open, Escape, heading choice, breakpoint change, no JS | Closed links untabbable; focus meaningful; desktop contents visible; reading survives without JS |
 | MTL | Long code and widest table | Local scrolling; copy button does not cover text |
 | Consensus | Empty results, reset, filter, sort, pagination, modal, export | Existing counts/data/export preserved; titled dialog and correct focus return |
