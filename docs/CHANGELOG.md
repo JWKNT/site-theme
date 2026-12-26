@@ -1,5 +1,11 @@
 # Change record
 
+## 2026-12-25 — Second desktop review
+
+- Fit the homepage on short laptop screens. Keep search and the site filter in reach as results scroll.
+- Check the menus, diagrams, open records and chapter lists across the 26 sites. The [release record](VALIDATION-2026-12-25-SECOND.md) lists the comparisons, builds and checks.
+- Update the QA skill to cover short screens, keyboard focus under sticky controls and comparisons after an action.
+
 ## 2026-12-25 — Color values and component examples
 
 - Display the current value of each theme color. Select a swatch to copy the value when the browser allows clipboard access.
