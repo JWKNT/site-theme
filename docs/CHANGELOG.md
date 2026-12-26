@@ -1,5 +1,12 @@
 # Change record
 
+## 2026-12-26 — Sixth desktop review
+
+- Give each homepage category a drawing. Put account domains next to names and skill descriptions beside the instructions.
+- Let visitors choose the number of paintings in a row. Show the actual sizes of icons and letters on both backgrounds.
+- Show related results beside each AI Math article. Add section links to the graph theory tours. Highlight the selected search term in Readers.
+- The [release record](VALIDATION-2026-12-26-SIXTH.md) lists all 26 sites, their Pages builds and the limits of the checks.
+
 ## 2026-12-26 — Fifth desktop review
 
 - Show direct page matches above the homepage search results. Group reader matches by chapter and keep the selected reading mode when you open a passage.

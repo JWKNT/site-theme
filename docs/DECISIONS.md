@@ -1,5 +1,13 @@
 # Design decisions
 
+## 047 — Keep the first result visible below fixed controls (2026-12-26)
+
+In Style Library, the first row of icons could disappear behind the tabs. This happened after a visitor scrolled down a long list and opened another tab.
+
+When a tab change puts the start of the new list above the visible area, scroll the list into view. Allow for the full height of the controls. Leave keyboard focus on the selected tab.
+
+This resets the scroll position when visitors switch lists. Reconsider the reset if the library adds a way to resume at a particular item. Check direct links and enlarged text when the toolbar changes.
+
 ## 046 — Keep comparisons on the same scale (2026-12-26)
 
 A font is hard to compare once its sample scrolls out of view. Two bars of the same length can also suggest equal values when each row has a different scale.
