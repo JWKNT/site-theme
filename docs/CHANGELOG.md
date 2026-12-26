@@ -1,5 +1,11 @@
 # Change record
 
+## 2026-12-25 — Translation readers
+
+- The old reader reserved a line for the speaker even in narration. Keep the space only when at least one translation names a speaker.
+- In `v2/reader.css`, fit the chapter and search fields to the reading column. The language switch fits the masthead. Chapter text and counts can wrap independently.
+- Checked Albatross Koukairoku, Black Sheep Town and Omniscient Reader’s Viewpoint in Chromium with the candidate stylesheet. Chapter menus and search worked at 1440, 900 and 390 pixels and at double text size on desktop. Both script readers switched modes. The 76 theme tests passed.
+
 ## 2026-12-09 — Formula tables in Safari
 
 - Safari spread the parts of a table cell or an aligned line of a formula apart, so formulas over several lines were garbled. The cause was the prefixed alignment values `-webkit-right` and `-webkit-left` on Temml's cells. `components.css` now gives them to Chromium only, as Temml's own style sheet does. Checked in WebKit, Chromium and Firefox.
