@@ -48,3 +48,16 @@ test('the reference offers the original SVG for each symbol, once', () => {
   assert.deepEqual(files.sort(), assets.map(a => 'v2/symbols/' + a.id + '.svg').sort());
   for (const path of files) assert.match(readFileSync(new URL(path, root), 'utf8'), /<svg /);
 });
+
+test('symbol previews use the name, description and 24-unit artwork of each download', () => {
+  const root = new URL('../', import.meta.url);
+  const html = readFileSync(new URL('index.html', root), 'utf8');
+  const items = [...html.matchAll(/<a href="(v2\/symbols\/[^"]+\.svg)" download title="([^"]+)"><img src="([^"]+)"[^>]*><span class="symbol-name">([^<]+)<\/span>/g)];
+  assert.equal(items.length, html.split(' download title=').length - 1);
+  assert.ok(items.length);
+  for (const [, file, description, src, name] of items) {
+    assert.equal(file, src, name);
+    assert.ok(description.trim() && name.trim());
+    assert.match(readFileSync(new URL(file, root), 'utf8'), /viewBox="0 0 24 24"/);
+  }
+});

@@ -22,8 +22,9 @@
     <link rel="stylesheet" href="v2/base.css?v=20261102-code">
     <link rel="stylesheet" href="v2/components.css">
     <script src="v2/components.js" defer></script>
+    <script src="v2/symbol-view.js?v=20261226" defer></script>
     <script src="v2/palette.js?v=20261226-proof" defer></script>
-    <link rel="stylesheet" href="v2/docs.css?v=20261226-proof">
+    <link rel="stylesheet" href="v2/docs.css?v=20261226-symbol-view">
   </head>
   <body data-site-tone="blue">
     <a class="skip-link" href="#theme-doc">Skip to content</a>
@@ -115,32 +116,36 @@
       <section class="symbol-set" id="symbols" aria-labelledby="symbol-title">
         <h2 id="symbol-title">Site symbols</h2>
         <p>Select a symbol to download its SVG.</p>
+        <figure class="symbol-view" hidden aria-hidden="true">
+          <div></div>
+          <figcaption><strong></strong><span></span></figcaption>
+        </figure>
         <ul>
-          <li><a href="v2/symbols/ai-math.svg" download title="A needle that turns inside a deltoid"><img src="v2/symbols/ai-math.svg" width="40" height="40" loading="lazy" alt="">AI Math Results<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/ai-painting.svg" download title="A canvas with one brush stroke and the ring of the brush at its end"><img src="v2/symbols/ai-painting.svg" width="40" height="40" loading="lazy" alt="">AI Painting<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/albatross-koukairoku.svg" download title="Swept wings and a voyage bearing"><img src="v2/symbols/albatross-koukairoku.svg" width="40" height="40" loading="lazy" alt="">Albatross Koukairoku<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/baba-is-you.svg" download title="A rule crossing between tiles"><img src="v2/symbols/baba-is-you.svg" width="40" height="40" loading="lazy" alt="">Baba Is You<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/better-minecraft-1-12-2.svg" download title="A block with a mark on its top face"><img src="v2/symbols/better-minecraft-1-12-2.svg" width="40" height="40" loading="lazy" alt="">Better 1.12.2<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/black-sheep-town.svg" download title="An outlier in the town grid"><img src="v2/symbols/black-sheep-town.svg" width="40" height="40" loading="lazy" alt="">Black Sheep Town<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/bl2.svg" download title="Faceted armory reticle"><img src="v2/symbols/bl2.svg" width="40" height="40" loading="lazy" alt="">Borderlands 2<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/box-puzzles.svg" download title="Nested logical chambers"><img src="v2/symbols/box-puzzles.svg" width="40" height="40" loading="lazy" alt="">Box Logic<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/eastern-star.svg" download title="Offset stellar bearings"><img src="v2/symbols/eastern-star.svg" width="40" height="40" loading="lazy" alt="">Eastern Star<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/home.svg" download title="Ruffle seal, style library i0063"><img src="v2/symbols/home.svg" width="40" height="40" loading="lazy" alt="">Home<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/links.svg" download title="Paired open links and joining bar"><img src="v2/symbols/links.svg" width="40" height="40" loading="lazy" alt="">Links<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/logical-solver.svg" download title="Orthogonal solved path"><img src="v2/symbols/logical-solver.svg" width="40" height="40" loading="lazy" alt="">Logical Solvers<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/mtl-guide.svg" download title="Two passages crossing a shared fold"><img src="v2/symbols/mtl-guide.svg" width="40" height="40" loading="lazy" alt="">MTL Guide<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/mystery-report.svg" download title="Converging aperture"><img src="v2/symbols/mystery-report.svg" width="40" height="40" loading="lazy" alt="">Mystery Consensus<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/ngu-idle-dashboard.svg" download title="Progress arc and rising trace"><img src="v2/symbols/ngu-idle-dashboard.svg" width="40" height="40" loading="lazy" alt="">NGU Idle<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/omnifactory.svg" download title="A cog with six square teeth around a square casing"><img src="v2/symbols/omnifactory.svg" width="40" height="40" loading="lazy" alt="">Omnifactory<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/omniscient-readers-viewpoint.svg" download title="An eye above an open book"><img src="v2/symbols/omniscient-readers-viewpoint.svg" width="40" height="40" loading="lazy" alt="">Omniscient Reader’s Viewpoint<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/pokemon-reborn.svg" download title="A split sphere with a rising seam"><img src="v2/symbols/pokemon-reborn.svg" width="40" height="40" loading="lazy" alt="">Pokémon Reborn<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/profile.svg" download title="Paired helix"><img src="v2/symbols/profile.svg" width="40" height="40" loading="lazy" alt="">Profile<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/puzzles.svg" download title="Interlocking offset paths"><img src="v2/symbols/puzzles.svg" width="40" height="40" loading="lazy" alt="">Puzzles<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/notes.svg" download title="A ruled margin with three lines of text and a note beside them"><img src="v2/symbols/notes.svg" width="40" height="40" loading="lazy" alt="">RH Notes<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/readers.svg" download title="Converging leaves and central fold"><img src="v2/symbols/readers.svg" width="40" height="40" loading="lazy" alt="">Readers<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/site-theme.svg" download title="Offset rules and registration point"><img src="v2/symbols/site-theme.svg" width="40" height="40" loading="lazy" alt="">Site Theme<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/style-library.svg" download title="A decorated initial beside lines of text"><img src="v2/symbols/style-library.svg" width="40" height="40" loading="lazy" alt="">Style Library<span class="sr-only"> (download SVG)</span></a></li>
-          <li><a href="v2/symbols/writing.svg" download title="Open stroke and ruled baseline"><img src="v2/symbols/writing.svg" width="40" height="40" loading="lazy" alt="">Writing<span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/ai-math.svg" download title="A needle that turns inside a deltoid"><img src="v2/symbols/ai-math.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">AI Math Results</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/ai-painting.svg" download title="A canvas with one brush stroke and the ring of the brush at its end"><img src="v2/symbols/ai-painting.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">AI Painting</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/albatross-koukairoku.svg" download title="Swept wings and a voyage bearing"><img src="v2/symbols/albatross-koukairoku.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Albatross Koukairoku</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/baba-is-you.svg" download title="A rule crossing between tiles"><img src="v2/symbols/baba-is-you.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Baba Is You</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/better-minecraft-1-12-2.svg" download title="A block with a mark on its top face"><img src="v2/symbols/better-minecraft-1-12-2.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Better 1.12.2</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/black-sheep-town.svg" download title="An outlier in the town grid"><img src="v2/symbols/black-sheep-town.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Black Sheep Town</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/bl2.svg" download title="Faceted armory reticle"><img src="v2/symbols/bl2.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Borderlands 2</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/box-puzzles.svg" download title="Nested logical chambers"><img src="v2/symbols/box-puzzles.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Box Logic</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/eastern-star.svg" download title="Offset stellar bearings"><img src="v2/symbols/eastern-star.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Eastern Star</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/home.svg" download title="Ruffle seal, style library i0063"><img src="v2/symbols/home.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Home</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/links.svg" download title="Paired open links and joining bar"><img src="v2/symbols/links.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Links</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/logical-solver.svg" download title="Orthogonal solved path"><img src="v2/symbols/logical-solver.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Logical Solvers</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/mtl-guide.svg" download title="Two passages crossing a shared fold"><img src="v2/symbols/mtl-guide.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">MTL Guide</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/mystery-report.svg" download title="Converging aperture"><img src="v2/symbols/mystery-report.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Mystery Consensus</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/ngu-idle-dashboard.svg" download title="Progress arc and rising trace"><img src="v2/symbols/ngu-idle-dashboard.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">NGU Idle</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/omnifactory.svg" download title="A cog with six square teeth around a square casing"><img src="v2/symbols/omnifactory.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Omnifactory</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/omniscient-readers-viewpoint.svg" download title="An eye above an open book"><img src="v2/symbols/omniscient-readers-viewpoint.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Omniscient Reader’s Viewpoint</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/pokemon-reborn.svg" download title="A split sphere with a rising seam"><img src="v2/symbols/pokemon-reborn.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Pokémon Reborn</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/profile.svg" download title="Paired helix"><img src="v2/symbols/profile.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Profile</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/puzzles.svg" download title="Interlocking offset paths"><img src="v2/symbols/puzzles.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Puzzles</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/notes.svg" download title="A ruled margin with three lines of text and a note beside them"><img src="v2/symbols/notes.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">RH Notes</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/readers.svg" download title="Converging leaves and central fold"><img src="v2/symbols/readers.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Readers</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/site-theme.svg" download title="Offset rules and registration point"><img src="v2/symbols/site-theme.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Site Theme</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/style-library.svg" download title="A decorated initial beside lines of text"><img src="v2/symbols/style-library.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Style Library</span><span class="sr-only"> (download SVG)</span></a></li>
+          <li><a href="v2/symbols/writing.svg" download title="Open stroke and ruled baseline"><img src="v2/symbols/writing.svg" width="40" height="40" loading="lazy" alt=""><span class="symbol-name">Writing</span><span class="sr-only"> (download SVG)</span></a></li>
         </ul>
       </section>
     </main>
