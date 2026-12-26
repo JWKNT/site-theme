@@ -1,5 +1,11 @@
 # Change record
 
+## 2026-12-25 — Third desktop review
+
+- Remove Links and Riemann Hypothesis Notes from the homepage and search. Keep their direct addresses active.
+- Show matches by site in the search margin and add illustrations to the math guides, previews and catalogs.
+- The [release record](VALIDATION-2026-12-25-THIRD.md) lists all 26 comparisons, Pages deployments and checks.
+
 ## 2026-12-25 — Typography and section links
 
 - Set the same letter pair in each of the four type roles. Use the reading face for the Wrenfold sample.
