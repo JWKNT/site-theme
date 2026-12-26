@@ -1,5 +1,11 @@
 # Change record
 
+## 2026-12-25 — Color values and component examples
+
+- Display the current value of each theme color. Select a swatch to copy the value when the browser allows clipboard access.
+- Pair each component example with its instructions on wide screens. Keep the section index above both columns.
+- Highlight both halves of a translation row when a reader follows it with the pointer or keyboard on a wide screen. Keep the stronger highlight for a direct link.
+
 ## 2026-12-25 — Desktop layouts and project guidance
 
 - Reorganize the homepage around three columns at wide widths. Keep the eight groups, all 28 links and the owner’s words. Align site names with search excerpts and reset the visible site filter on close. Pair profile names and handles on Accounts. Put the installation link in the Skills index.

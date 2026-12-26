@@ -102,6 +102,12 @@ footer { width: min(1120px, calc(100% - 44px)); margin-inline: auto; }
 .script-line:first-child { border-top: 0; }
 .script-line + .script-line { border-top: 1px solid var(--line); }
 .chapter-divider + .script-line { margin-top: 0; border-top: 0; }
+/* Follow a translation across the gutter without obscuring a linked line. */
+@media screen and (min-width: 60rem) and (hover: hover) and (pointer: fine) {
+  body:not(.english-reader-mode) .script-line:not(:target, .choice-line):is(:hover, :focus-within) {
+    background-color: var(--surface);
+  }
+}
 .script-line:target { background: var(--surface-blue); }
 .line-number { display: flex; align-items: center; justify-content: center; padding: 12px 6px; color: var(--faint); font: var(--text-meta, .75rem)/1.4 var(--mono); text-align: center; text-decoration: none; }
 .line-number:hover { color: var(--blue); }

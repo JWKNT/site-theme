@@ -9,6 +9,8 @@ Read site-theme/docs/QA-MATRIX.md and select the rows relevant to the requested 
 
 Compare the same task and data before and after the change. At 1440 × 900, note the first visible passage, results or actions. Check long names, uneven groups and the last row. At 200% text, check the reading column even if the document has no horizontal overflow. A wide figure can leave too little room for a sentence.
 
+For layouts that depend on screen height, check a 1280 × 720 laptop. Scroll past a sticky toolbar. Tab back to the first result and check that the toolbar leaves the focused link visible. If the main change appears after an action, capture that state before and after the edit. Use the same query, selection or chapter in both images.
+
 For a directory, compare the ordered destinations and keyboard path. Check the largest section and the single-link sections. With search open, choose a site, clear or close search, then reopen it. Check the displayed selection against the native value. For a tabbed catalog, test independent queries, an empty result, clearing the filter and keyboard tab changes.
 
 For shared-theme work, make the browser actually load the candidate local theme. Use temporary response rewriting or request interception for the production theme URL, or a throwaway preview copy. Never commit localhost URLs. Rebuild generated documents and the solver export first. Build Jekyll locally; do not mistake archived _site output for the candidate source.
