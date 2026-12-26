@@ -6,7 +6,13 @@
 - Add live color samples and copyable setup code to the theme reference. Give the philosophy page a margin for section headings. Simplify the component examples. Keep all of these styles in `v2/docs.css`.
 - The Style Library now compares fonts in pairs and filters fonts, icons and alphabets independently. The empty Links collection points to Accounts. AI Math Results has an alphabetical index. Each graph theory tour sits beside links to both editions of its paper.
 - Update the design, QA and release skills. Decision 045 covers the use of wide screens. The inventory distinguishes active interfaces from redirects and historical checkouts.
-- Chromium checks covered light and dark at 1440 and 390 pixels, enlarged text, keyboard search, color samples, catalog filters and navigation. Links used a local 205-entry fixture and a simulated failed request for recovery checks. The 27 math articles and four graph pages kept their document bodies byte for byte. The project tests passed.
+- Chromium checks covered light and dark at 1440 and 390 pixels, enlarged text, keyboard search, color samples, catalog filters and navigation. Links used a local 205-entry fixture and a simulated failed request for recovery checks. The 27 math articles and four graph pages kept their document bodies byte for byte. See the [release checks and limitations](VALIDATION-2026-12-25.md).
+
+## 2026-12-25 — Project pages
+
+- Put archive navigation, examples, data and settings beside their working surfaces. Update the puzzle collection and four offline solver layouts. Keep the original diagrams, source data, mathematical statements and game logic.
+- Add search to the story and run indexes. Group the chapter list, translation guides and playthrough tasks. Improve country tables, comparison views and the disconnected dashboard.
+- The [release record](VALIDATION-2026-12-25.md) lists the projects, previous and new revisions, browser checks and two randomized solver failures.
 
 ## 2026-12-25 — Translation readers
 
