@@ -1,5 +1,44 @@
 # Desktop repository and Pages inventory
 
+## Current public interfaces, 2026-12-25
+
+GitHub reported 29 Pages deployments for JWKNT. The following 26 repositories have distinct interfaces in the desktop update. All use the main branch. The paths are relative to [jehlp.net](https://jehlp.net/).
+
+| Repository | Public route | Publication |
+| --- | --- | --- |
+| `JWKNT.github.io` | `/` | Actions, homepage, Accounts, Skills and search |
+| `ai-math` | `/ai-math/` | Pages from main |
+| `ai-painting` | `/ai-painting/` | Pages from main |
+| `albatross-koukairoku` | `/albatross-koukairoku/` | Pages from main |
+| `baba-is-you` | `/baba-is-you/` | Pages from main |
+| `better-minecraft-1-12-2` | `/better-minecraft-1-12-2/` | Pages from main |
+| `bl2` | `/bl2/` | Pages from main |
+| `black-sheep-town` | `/black-sheep-town/` | Pages from main |
+| `box-puzzles` | `/box-puzzles/` | Actions, generated site |
+| `cookie-clicker` | `/cookie-clicker/` | Pages from main |
+| `erdos1016` | `/erdos1016/` | Actions, site/ and papers |
+| `gazetteer` | `/gazetteer/` | Pages from main |
+| `links` | `/links/` | Actions, generated link data |
+| `logical-solver` | `/logical-solver/` | Pages from main |
+| `mtl-guide` | `/mtl-guide/` | Pages from main |
+| `mystery-report` | `/mystery-report/` | Pages from main |
+| `ngu-idle-dashboard` | `/ngu-idle-dashboard/` | Pages from main |
+| `notes` | `/notes/` | Pages from main |
+| `omnifactory` | `/omnifactory/` | Pages from main |
+| `omniscient-readers-viewpoint` | `/omniscient-readers-viewpoint/` | Pages from main |
+| `pokemon-reborn` | `/pokemon-reborn/` | Pages from main |
+| `profile` | `/profile/` | Actions, public artifact |
+| `puzzles` | `/puzzles/` | Pages from main |
+| `readers` | `/readers/` | Pages from main |
+| `site-theme` | `/site-theme/` | Actions, shared assets and reference |
+| `style-library` | `/style-library/` | Pages from main |
+
+The remaining deployments are the excluded `ndb-idle` and the two recording stores `baba-is-you-media` and `baba-is-you-media-2`. Both recording stores redirect to `/baba-is-you/`. The project link for Erdős opens `/erdos1016/graph-theory/`. The link for Notes opens `/notes/rh/`.
+
+For later releases, check GitHub Pages again. The records below describe earlier deployments.
+
+## Historical inventory
+
 The handoff snapshot and the matching checkouts under `/Users/jw/Desktop/bin` were
 inspected 2026-09-05. GitHub Pages settings were then checked while signed in, and
 the public routes below were confirmed before release.

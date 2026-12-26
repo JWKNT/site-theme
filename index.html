@@ -20,67 +20,91 @@
     <link rel="icon" href="v2/favicons/site-theme.png" type="image/png">
     <script src="v2/theme.js?v=20260930-header-home"></script>
     <link rel="stylesheet" href="v2/base.css?v=20261102-code">
-    <link rel="stylesheet" href="v2/docs.css?v=20260930-mobile-header">
+    <link rel="stylesheet" href="v2/components.css">
+    <script src="v2/components.js" defer></script>
+    <link rel="stylesheet" href="v2/docs.css?v=20261225-reference">
   </head>
   <body data-site-tone="blue">
     <a class="skip-link" href="#theme-doc">Skip to content</a>
     <header class="site-header site-header--identity">
       <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/site-theme.png" width="32" height="32" alt=""><span class="site-title">Site theme</span></div>
-      <nav aria-label="Site links"><span class="docs-nav-links"><a href="components.html">Components</a><a href="philosophy.html">Philosophy</a><a href="SKILLS.md">Codex skills</a><a href="docs/CHANGELOG.md">Changes</a></span><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+      <nav aria-label="Site links"><span class="docs-nav-links"><a href="components.html">Components</a><a href="philosophy.html">Philosophy</a><a href="/skills/">Skills</a><a href="docs/CHANGELOG.md">Changes</a></span><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
     </header>
-    <main id="theme-doc" tabindex="-1" class="theme-doc">
+    <main id="theme-doc" tabindex="-1" class="theme-doc design-doc">
       <header>
         <h1>Design system</h1>
       </header>
-      <div class="site-divider" data-ornament="constellation" aria-hidden="true"><span></span></div>
-      <section>
-        <h2>Use</h2>
-        <p>Load the shared foundation before a site-specific stylesheet:</p>
-        <pre><code>&lt;script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"&gt;&lt;/script&gt;
-&lt;link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261108-justify"&gt;
-&lt;link rel="stylesheet" href="assets/styles.css"&gt;</code></pre>
-      </section>
-      <section>
-        <h2>Typography</h2>
-        <dl class="type-specimen">
-          <dt>Headings</dt><dd style="font-family: var(--display); font-weight: 700">Use bold Palatino for interface titles.</dd>
-          <dt>Reading</dt><dd>Use Wrenfold Text for explanations and long text.</dd>
-          <dt>Interface</dt><dd class="ui">Use Georgia for controls, filters, and metadata.</dd>
-          <dt>Data</dt><dd class="mono">0123456789 · ids · values · state</dd>
-        </dl>
-      </section>
-      <section>
-        <h2>Readable at every density</h2>
-        <p>Use 18–20px for long text and 16px for dense reference text. Use 14px for regular controls and 12px for secondary metadata. Before you decrease label sizes, let the toolbar wrap. Assess plot annotations and puzzle candidates separately.</p>
-        <div class="table-scroll" tabindex="0" aria-label="Shared type and control scale">
-          <table><caption>Shared v2 scale</caption><thead><tr><th scope="col">Role</th><th scope="col">Token</th><th scope="col">Default</th></tr></thead>
-          <tbody><tr><th scope="row">Reading</th><td><code>--text-body</code></td><td>1rem</td></tr>
-          <tr><th scope="row">Interface</th><td><code>--text-ui</code></td><td>.875rem</td></tr>
-          <tr><th scope="row">Metadata</th><td><code>--text-meta</code></td><td>.75rem</td></tr>
-          <tr><th scope="row">Control height</th><td><code>--control-size</code></td><td>2.25rem · 2.75rem on touch</td></tr></tbody></table>
-        </div>
-        <details><summary>How to apply the scale</summary><p>The shared stylesheet supplies defaults. A site stylesheet can override them. Change the declaration that controls the layout. Keep chart and board geometry in the site stylesheet. See the <a href="docs/DESIGN-SYSTEM.md">design system</a> for ownership and exceptions.</p></details>
-      </section>
-      <section>
-        <h2>Transitions</h2>
-        <p>A subject change can use one ruled ornament. Remove adjacent section boundary rules. This prevents duplicate lines.</p>
-        <div class="ornament-specimen" aria-hidden="true">
-          <span>✦</span><span>⁂</span><span>◆</span><span>⋈</span><span>§</span><span>✣</span>
-        </div>
-        <pre><code>&lt;section class="section-block"&gt;…&lt;/section&gt;
+      <div class="design-samples">
+        <section>
+          <h2>Typography</h2>
+          <dl class="type-specimen">
+            <dt>Headings</dt><dd style="font-family: var(--display); font-weight: 700">Use bold Palatino for interface titles.</dd>
+            <dt>Reading</dt><dd>Use Wrenfold Text for explanations and long text.</dd>
+            <dt>Interface</dt><dd class="ui">Use Georgia for controls, filters, and metadata.</dd>
+            <dt>Data</dt><dd class="mono">0123456789 · ids · values · state</dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Colors</h2>
+          <ul class="theme-palette">
+            <li style="--sample: var(--paper)"><code>--paper</code></li>
+            <li style="--sample: var(--ink)"><code>--ink</code></li>
+            <li style="--sample: var(--surface)"><code>--surface</code></li>
+            <li style="--sample: var(--line)"><code>--line</code></li>
+            <li style="--sample: var(--muted)"><code>--muted</code></li>
+            <li style="--sample: var(--blue)"><code>--blue</code></li>
+            <li style="--sample: var(--good)"><code>--good</code></li>
+            <li style="--sample: var(--warn)"><code>--warn</code></li>
+            <li style="--sample: var(--bad)"><code>--bad</code></li>
+            <li style="--sample: var(--mark)"><code>--mark</code></li>
+            <li style="--sample: var(--tone-plum)"><code>--tone-plum</code></li>
+            <li style="--sample: var(--tone-teal)"><code>--tone-teal</code></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Principles</h2>
+          <ul>
+            <li>Show the first passage, result or control near the top of the page.</li>
+            <li>Keep the reading column narrow enough to follow each line.</li>
+            <li>Keep examples beside the text they explain.</li>
+            <li>Reserve color for meaningful state and comparison.</li>
+            <li>Keep controls and content clear for keyboard use, phones, and print.</li>
+          </ul>
+          <p><a href="philosophy.html">Philosophy</a> · <a href="components.html">Component examples</a></p>
+        </section>
+      </div>
+      <div class="design-reference">
+        <section>
+          <h2>Load the theme</h2>
+          <p>Put the theme script in the document head. Load the project stylesheet last.</p>
+          <pre data-copy-code tabindex="0"><code>&lt;script src="https://jehlp.net/site-theme/v2/theme.js"&gt;&lt;/script&gt;
+&lt;link rel="stylesheet"
+      href="https://jehlp.net/site-theme/v2/base.css"&gt;
+&lt;link rel="stylesheet"
+      href="assets/styles.css"&gt;</code></pre>
+        </section>
+        <section>
+          <h2>Type and control sizes</h2>
+          <p>Use 18–20px for long passages and 16px for reference text. Let a toolbar wrap before reducing the label size.</p>
+          <div class="table-scroll" tabindex="0" aria-label="Shared type and control scale">
+            <table><caption>Shared v2 scale</caption><thead><tr><th scope="col">Role</th><th scope="col">Token</th><th scope="col">Default</th></tr></thead>
+            <tbody><tr><th scope="row">Reading</th><td><code>--text-body</code></td><td>1rem</td></tr>
+            <tr><th scope="row">Interface</th><td><code>--text-ui</code></td><td>.875rem</td></tr>
+            <tr><th scope="row">Metadata</th><td><code>--text-meta</code></td><td>.75rem</td></tr>
+            <tr><th scope="row">Control height</th><td><code>--control-size</code></td><td>2.25rem · 2.75rem on touch</td></tr></tbody></table>
+          </div>
+          <details><summary>How to apply the scale</summary><p>The shared stylesheet supplies defaults. A site stylesheet can override them. Change the declaration that controls the layout. Keep chart and board geometry in the site stylesheet. See the <a href="docs/DESIGN-SYSTEM.md">design system</a> for ownership and exceptions.</p></details>
+        </section>
+        <section>
+          <h2>Transitions</h2>
+          <p>Use one ornament between major sections. Remove the borders on either side of it.</p>
+          <div class="ornament-specimen" aria-hidden="true">
+            <span>✦</span><span>⁂</span><span>◆</span><span>⋈</span><span>§</span><span>✣</span>
+          </div>
+          <pre data-copy-code tabindex="0"><code>&lt;section class="section-block"&gt;…&lt;/section&gt;
 &lt;div class="site-divider" data-ornament="helix" aria-hidden="true"&gt;&lt;span&gt;&lt;/span&gt;&lt;/div&gt;</code></pre>
-      </section>
-      <section>
-        <h2>Principles</h2>
-        <ul>
-          <li>Put the material before promotional content.</li>
-          <li>Use type, line length, rules, and disclosures to show the information hierarchy.</li>
-          <li>Before you add boxes, use margins for context and whitespace for separation.</li>
-          <li>Reserve color for meaningful state and comparison.</li>
-          <li>Keep controls and content clear for keyboard use, phones, and print.</li>
-        </ul>
-        <p><a href="philosophy.html">Full philosophy and component guidance</a>.</p>
-      </section>
+        </section>
+      </div>
     </main>
   </body>
 </html>

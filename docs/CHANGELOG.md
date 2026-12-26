@@ -1,5 +1,13 @@
 # Change record
 
+## 2026-12-25 — Desktop layouts and project guidance
+
+- Reorganize the homepage around three columns at wide widths. Keep the eight groups, all 28 links and the owner’s words. Align site names with search excerpts and reset the visible site filter on close. Pair profile names and handles on Accounts. Put the installation link in the Skills index.
+- Add live color samples and copyable setup code to the theme reference. Give the philosophy page a margin for section headings. Simplify the component examples. Keep all of these styles in `v2/docs.css`.
+- The Style Library now compares fonts in pairs and filters fonts, icons and alphabets independently. The empty Links collection points to Accounts. AI Math Results has an alphabetical index. Each graph theory tour sits beside links to both editions of its paper.
+- Update the design, QA and release skills. Decision 045 covers the use of wide screens. The inventory distinguishes active interfaces from redirects and historical checkouts.
+- Chromium checks covered light and dark at 1440 and 390 pixels, enlarged text, keyboard search, color samples, catalog filters and navigation. Links used a local 205-entry fixture and a simulated failed request for recovery checks. The 27 math articles and four graph pages kept their document bodies byte for byte. The project tests passed.
+
 ## 2026-12-25 — Translation readers
 
 - The old reader reserved a line for the speaker even in narration. Keep the space only when at least one translation names a speaker.

@@ -20,25 +20,24 @@
     <link rel="icon" href="v2/favicons/site-theme.png" type="image/png">
     <script src="v2/theme.js?v=20260930-header-home"></script>
     <link rel="stylesheet" href="v2/base.css?v=20261102-code">
-    <link rel="stylesheet" href="v2/docs.css">
+    <link rel="stylesheet" href="v2/docs.css?v=20261225-reference">
   </head>
   <body data-site-tone="blue">
     <a class="skip-link" href="#philosophy">Skip to content</a>
     <header class="site-header site-header--identity">
       <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/site-theme.png" width="32" height="32" alt=""><span class="site-title">Site theme</span></div>
-      <nav aria-label="Site links"><span class="docs-nav-links"><a href="index.html">Design system</a><a href="components.html">Components</a><a href="SKILLS.md">Codex skills</a><a href="docs/CHANGELOG.md">Changes</a></span><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+      <nav aria-label="Site links"><span class="docs-nav-links"><a href="index.html">Design system</a><a href="components.html">Components</a><a href="/skills/">Skills</a><a href="docs/CHANGELOG.md">Changes</a></span><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
     </header>
     <main id="philosophy" tabindex="-1" class="theme-doc philosophy-doc">
       <header>
         <h1>Philosophy</h1>
       </header>
-      <div class="site-divider" data-ornament="folio" aria-hidden="true"><span></span></div>
       <section>
         <h2>Start with the material</h2>
-        <p>Structure follows the information. Long text needs a readable line length. Dense archives need clear organization. Tools need clear state and controls. Use the shared design with a layout that suits each page.</p>
+        <p>Keep long passages to 66–72 characters per line. Group related entries in an archive. Put a tool’s controls beside the values they change.</p>
       </section>
       <section>
-        <h2>Keep the interface subordinate</h2>
+        <h2>Type and controls</h2>
         <ul>
           <li>Prefer text, whitespace, and alignment before containers or decoration.</li>
           <li>Use Wrenfold Text for reading content and article headings. Use Georgia for ordinary interface text and Palatino for interface headings. Use monospace for values, identifiers, shortcuts, and compact status. Reserve sans serif for very small chart labels.</li>
@@ -49,27 +48,30 @@
         </ul>
       </section>
       <section>
-        <h2>Make hierarchy skimmable</h2>
-        <p>Organize long pages by title and date, section headings, summaries, primary material, and optional detail. Where space permits, put context in a margin. On narrow screens, put it in the text flow.</p>
-        <p>Use margins for useful context or comparison. Remove unexplained section numbers and empty promotional space. Decrease excessive gaps and balance columns. Keep readable line lengths and clear separation.</p>
+        <h2>Page structure</h2>
+        <p>Use section headings to help readers find a passage. Put a figure or reference beside the paragraph that uses it. When the text column becomes too narrow, move the figure into the text.</p>
         <p>Justify text by default. The shared stylesheet aligns paragraphs to both edges and hyphenates them, so that the word spacing stays even. Headings, controls, tables, code and captions keep their own alignment.</p>
         <p>Use one ruled ornament for a major subject change. Choose a small symbol that suits the material. Remove adjacent section and disclosure rules to prevent duplicate lines.</p>
-      <p>Put one PNG-centered divider before the main puzzle unit, after all rules and worked examples. Keep its introduction, solve links, and grids together below the line. Choose this boundary by meaning. The first image does not necessarily start the main puzzle. Align the divider with the layout.</p>
-      <p>Use a transition ornament that differs from the masthead logo. A thin, square-edged sheet can group the main solve links, grids, and references. Use the divider as its top edge. Keep examples outside the sheet. Preserve original diagram colors. Avoid shadows and excessive inset.</p><p>Group actual solve actions together. Keep post-grid links in place and preserve the prose structure.</p>
       </section>
       <section>
-        <h2>Earn every feature</h2>
-        <p>Use search, filters, sorting, pagination, drawers, and dialogs when they help readers find, read, compare, or operate the material. Keep simple tasks simple as the dataset grows.</p>
+        <h2>Puzzle sheets</h2>
+        <p>Put one PNG-centered divider before the main puzzle unit, after all rules and worked examples. Keep its introduction, solve links, and grids together below the line. Choose this boundary by meaning. The first image does not necessarily start the main puzzle. Align the divider with the layout.</p>
+        <p>Use a transition ornament that differs from the masthead logo. A thin, square-edged sheet can group the main solve links, grids, and references. Use the divider as its top edge. Keep examples outside the sheet. Preserve original diagram colors. Avoid shadows and excessive inset.</p>
+        <p>Group actual solve actions together. Keep post-grid links in place and preserve the prose structure.</p>
+      </section>
+      <section>
+        <h2>Search and comparison</h2>
+        <p>Keep filters near the results. Show how to clear them when a search finds no matches.</p>
         <p>Choose one collection layout. Use compact paginated rows in the page flow, with optional details. For a comparison matrix, use a named overflow region. Do not combine pagination with a table that scrolls internally in both directions. Show sort direction in headings. Explain primary and secondary sorting in advanced controls, without unexplained digits.</p>
       </section>
       <section>
-        <h2>Share foundations, preserve identity</h2>
+        <h2>Site and project symbols</h2>
         <p>The theme controls the palette, type roles, focus behavior, accessibility helpers, standard page frames, transitions, and color modes. Each site keeps the layouts and visualizations that its subject requires.</p>
         <p>Pair each masthead title with a small abstract subject symbol. Do not use a Unicode glyph or emoji. Generate compatible transparent PNGs from the SVG geometry. Use black on paper and white on charcoal. The title supplies the name. Favicons use the same geometry in white on a circular black field. The site favicon shows the seal as the homepage draws it, in ink on a paper circle with the accent point.</p>
         <p>The site itself uses the Ruffle seal, icon i0063 of the style library. The homepage has one title: the seal, with the owner’s introduction beside it. One clear rule separates the introduction from the categories. The Home link in each header draws an open door, because a homepage is the way in. Do not draw Home as a house.</p>
       </section>
       <section>
-        <h2>Give every page a link preview</h2>
+        <h2>Link previews</h2>
         <p>Discord, Slack, Teams and other apps show a preview when someone shares a link: a title, a description and an image. They read the tags in the head of the page. They do not run scripts.</p>
         <p>Give every page the complete set of tags, with a title that names the page and a description that says what is on it. The image is the subject card of the site: its symbol in ink on an opaque square of paper. A page that is a picture, such as a painting or a puzzle, can show that picture. When you add or change a page, check its preview with <code>tools/check-embeds.mjs</code>.</p>
       </section>
@@ -93,11 +95,11 @@
         <p>Link a source on the words that state the result. Remove each sentence that the reader can do without. A claim of proof is not a confirmed proof. Keep the words for each exact.</p>
       </section>
       <section>
-        <h2>Accessibility is part of the style</h2>
+        <h2>Accessibility</h2>
         <p>Support keyboard use and visible focus. Give controls useful labels and live status. Respect reduced motion. Keep text legible in light and dark modes. On narrow screens, simplify the layout without hiding essential content.</p>
       </section>
       <section>
-        <h2>Test the ends of the scale</h2>
+        <h2>Test different sizes</h2>
         <p>Review empty and realistic states. Test narrow and wide viewports, both color modes, and keyboard focus. Test the largest plausible collection. Remove unnecessary interface elements without removing capability.</p>
       </section>
     </main>

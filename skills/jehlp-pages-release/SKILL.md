@@ -7,6 +7,10 @@ description: "Prepare a reviewed jehlp.net GitHub Pages update across the theme 
 
 Read site-theme/docs/REPOSITORIES.md, the current repo's remote, branch, git status, Pages workflow/settings, CNAME if present, and generator scripts. Confirm the actual destination: site maps to jehlp/JWsite, and ngu-idle-bot maps to JWKNT/ngu-idle-autopilot in the supplied snapshot. Folder names do not prove hosted paths.
 
+For a site-wide request, list the current owner repositories with Pages enabled. Read each Pages destination, branch and deployment workflow. Check each public root for a redirect or an independent interface. Compare the list with the homepage directory. One project can own several pages, and a media repository can redirect to a catalog. Keep the owner’s exclusions.
+
+The homepage builds its index from the published sites. Release shared dependencies before their consumers. After the consumers deploy, check the homepage workflow, the source commit in search-coverage.json and a real search. Keep the generated index out of the commit. If a checkout has unrelated edits, use a clean copy of the publishing branch.
+
 Preserve existing user work. Use an explicit file list per repo; never git add -A across the desktop bin directory. Build from authored sources, include tracked generated outputs, and review git diff --check. Do not commit local credentials, runtime game state, preview URL rewrites or stale _site output. Theme skills are maintained in site-theme and versioned with its source.
 
 Before a shared v2 release, review available consumers outside the archive, including reader surfaces, and confirm local candidates passed relevant QA. Publish new PNG marks and component assets before their consumers reference them. Consumer code using new CSS tokens should keep fallback values so release order does not blank the UI. Identify the theme commit, affected consumer commits and rollback commits; rebuild embedded exports, including their PNG identities, where needed.

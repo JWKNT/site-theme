@@ -1,5 +1,13 @@
 # Design decisions
 
+## 045 — Use wide screens for related material (2026-12-25)
+
+The homepage put nine game links opposite one art link. At 1440 × 900, reaching the last groups took almost a second screen. The tour index also left its right margin empty while the paper links added height below each description.
+
+Use available width for information that belongs together. On the homepage, Games spans two rows beside shorter groups. The final destination ends near 803px at that viewport. The tour index pairs each summary with both editions of its paper. The font library compares two faces at the same size.
+
+These layouts depend on the content. Keep them local and check them when groups change. Preserve source order and reading width. Stack columns when long titles or larger type make a side-by-side view difficult to read.
+
 ## 044 — No footers, subtitles or visible labels for self-evident controls (2026-11-29)
 
 **Evidence:** The owner asked to remove the notes under the headings and the footer of the genetic profile, and the summary line, counts, control labels and footer of the translation readers, then to make the same changes on every other page. The removed text repeated what the page showed or was provenance that the reader does not need on the page.
